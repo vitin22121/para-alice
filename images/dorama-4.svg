@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-labelledby="t4 d4">
+  <title id="t4">Casal sob os fogos de artifício</title>
+  <desc id="d4">Ilustração de um casal de mãos dadas em uma ponte à noite, vendo fogos de artifício coloridos refletidos no rio.</desc>
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#080d24"/>
+      <stop offset=".45" stop-color="#1c1038"/>
+      <stop offset=".75" stop-color="#3a1a3a"/>
+      <stop offset="1" stop-color="#1a0c1c"/>
+    </linearGradient>
+    <linearGradient id="river" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a1840"/>
+      <stop offset="1" stop-color="#0a0718"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx=".5" cy=".5" r=".72">
+      <stop offset=".52" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#05030c" stop-opacity=".78"/>
+    </radialGradient>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <filter id="soft2" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#night)"/>
+
+  <!-- estrelas -->
+  <g fill="#ffe9ee">
+    <circle cx="80" cy="90" r="1.8" opacity=".8"/><circle cx="150" cy="170" r="1.2" opacity=".6"/>
+    <circle cx="240" cy="70" r="1.5" opacity=".7"/><circle cx="330" cy="150" r="1" opacity=".5"/>
+    <circle cx="470" cy="90" r="1.6" opacity=".75"/><circle cx="560" cy="60" r="1.2" opacity=".55"/>
+    <circle cx="700" cy="130" r="1.8" opacity=".8"/><circle cx="740" cy="260" r="1.1" opacity=".5"/>
+    <circle cx="60" cy="300" r="1.4" opacity=".6"/><circle cx="380" cy="40" r="1.2" opacity=".5"/>
+    <circle cx="660" cy="380" r="1.1" opacity=".45"/><circle cx="200" cy="420" r="1.3" opacity=".5"/>
+  </g>
+
+  <!-- fogos -->
+  <g stroke-linecap="round">
+    <!-- fogos grandes, rosa -->
+    <g transform="translate(210 240)">
+      <circle r="60" fill="#f2a0b5" opacity=".22" filter="url(#soft)"/>
+      <g stroke="#f2a0b5" stroke-width="3">
+        <line x1="0" y1="0" x2="0" y2="-108"/><line x1="0" y1="0" x2="55" y2="-94"/>
+        <line x1="0" y1="0" x2="94" y2="-55"/><line x1="0" y1="0" x2="108" y2="0"/>
+        <line x1="0" y1="0" x2="94" y2="55"/><line x1="0" y1="0" x2="55" y2="94"/>
+        <line x1="0" y1="0" x2="0" y2="108"/><line x1="0" y1="0" x2="-55" y2="94"/>
+        <line x1="0" y1="0" x2="-94" y2="55"/><line x1="0" y1="0" x2="-108" y2="0"/>
+        <line x1="0" y1="0" x2="-94" y2="-55"/><line x1="0" y1="0" x2="-55" y2="-94"/>
+      </g>
+      <g fill="#ffe9ee">
+        <circle cx="0" cy="-108" r="3"/><circle cx="55" cy="-94" r="3"/><circle cx="94" cy="-55" r="3"/>
+        <circle cx="108" cy="0" r="3"/><circle cx="94" cy="55" r="3"/><circle cx="55" cy="94" r="3"/>
+        <circle cx="0" cy="108" r="3"/><circle cx="-55" cy="94" r="3"/><circle cx="-94" cy="55" r="3"/>
+        <circle cx="-108" cy="0" r="3"/><circle cx="-94" cy="-55" r="3"/><circle cx="-55" cy="-94" r="3"/>
+      </g>
+      <circle r="7" fill="#fff4ec"/>
+    </g>
+
+    <!-- fogos médios, dourados -->
+    <g transform="translate(600 190)">
+      <circle r="50" fill="#ffd9a8" opacity=".22" filter="url(#soft)"/>
+      <g stroke="#ffd9a8" stroke-width="2.6">
+        <line x1="0" y1="0" x2="0" y2="-86"/><line x1="0" y1="0" x2="61" y2="-61"/>
+        <line x1="0" y1="0" x2="86" y2="0"/><line x1="0" y1="0" x2="61" y2="61"/>
+        <line x1="0" y1="0" x2="0" y2="86"/><line x1="0" y1="0" x2="-61" y2="61"/>
+        <line x1="0" y1="0" x2="-86" y2="0"/><line x1="0" y1="0" x2="-61" y2="-61"/>
+      </g>
+      <g fill="#fff4ec">
+        <circle cx="0" cy="-86" r="2.6"/><circle cx="61" cy="-61" r="2.6"/><circle cx="86" cy="0" r="2.6"/>
+        <circle cx="61" cy="61" r="2.6"/><circle cx="0" cy="86" r="2.6"/><circle cx="-61" cy="61" r="2.6"/>
+        <circle cx="-86" cy="0" r="2.6"/><circle cx="-61" cy="-61" r="2.6"/>
+      </g>
+      <circle r="6" fill="#fff4ec"/>
+    </g>
+
+    <!-- fogos pequenos, vinho -->
+    <g transform="translate(420 380)">
+      <circle r="34" fill="#c95d7c" opacity=".25" filter="url(#soft)"/>
+      <g stroke="#e88aa3" stroke-width="2.2">
+        <line x1="0" y1="0" x2="0" y2="-58"/><line x1="0" y1="0" x2="41" y2="-41"/>
+        <line x1="0" y1="0" x2="58" y2="0"/><line x1="0" y1="0" x2="41" y2="41"/>
+        <line x1="0" y1="0" x2="0" y2="58"/><line x1="0" y1="0" x2="-41" y2="41"/>
+        <line x1="0" y1="0" x2="-58" y2="0"/><line x1="0" y1="0" x2="-41" y2="-41"/>
+      </g>
+      <circle r="5" fill="#ffe9ee"/>
+    </g>
+
+    <!-- faíscas -->
+    <g fill="#ffe9ee" opacity=".7">
+      <circle cx="120" cy="330" r="2"/><circle cx="290" cy="120" r="2"/>
+      <circle cx="680" cy="300" r="2"/><circle cx="520" cy="260" r="2"/>
+      <circle cx="360" cy="300" r="1.6"/><circle cx="720" cy="120" r="1.6"/>
+      <circle cx="180" cy="150" r="1.6"/><circle cx="640" cy="420" r="1.6"/>
+    </g>
+  </g>
+
+  <!-- skyline -->
+  <g fill="#120a1c" opacity=".95">
+    <rect x="-10" y="600" width="80" height="180"/>
+    <rect x="60" y="636" width="70" height="144"/>
+    <rect x="122" y="588" width="86" height="192"/>
+    <rect x="200" y="640" width="60" height="140"/>
+    <rect x="252" y="606" width="94" height="174"/>
+    <rect x="338" y="650" width="66" height="130"/>
+    <rect x="396" y="612" width="90" height="168"/>
+    <rect x="478" y="646" width="62" height="134"/>
+    <rect x="532" y="594" width="98" height="186"/>
+    <rect x="622" y="638" width="66" height="142"/>
+    <rect x="680" y="600" width="130" height="180"/>
+  </g>
+  <g fill="#ffd9a8" opacity=".45">
+    <rect x="14" y="630" width="5" height="8"/><rect x="36" y="662" width="5" height="8"/>
+    <rect x="140" y="618" width="5" height="8"/><rect x="166" y="652" width="5" height="8"/>
+    <rect x="272" y="636" width="5" height="8"/><rect x="302" y="670" width="5" height="8"/>
+    <rect x="416" y="642" width="5" height="8"/><rect x="446" y="676" width="5" height="8"/>
+    <rect x="552" y="624" width="5" height="8"/><rect x="584" y="658" width="5" height="8"/>
+    <rect x="700" y="630" width="5" height="8"/><rect x="734" y="664" width="5" height="8"/>
+  </g>
+
+  <!-- rio -->
+  <rect y="780" width="800" height="220" fill="url(#river)"/>
+  <g filter="url(#soft2)" opacity=".55">
+    <ellipse cx="210" cy="850" rx="70" ry="10" fill="#f2a0b5"/>
+    <ellipse cx="600" cy="880" rx="55" ry="8" fill="#ffd9a8"/>
+    <ellipse cx="420" cy="930" rx="45" ry="7" fill="#c95d7c"/>
+    <ellipse cx="300" cy="960" rx="60" ry="8" fill="#ffd9a8" opacity=".5"/>
+    <ellipse cx="660" cy="950" rx="40" ry="6" fill="#f2a0b5" opacity=".5"/>
+  </g>
+  <g stroke="#f2a0b5" stroke-opacity=".18" stroke-width="2" stroke-linecap="round">
+    <line x1="120" y1="820" x2="260" y2="820"/><line x1="480" y1="840" x2="620" y2="840"/>
+    <line x1="200" y1="900" x2="330" y2="900"/><line x1="540" y1="920" x2="700" y2="920"/>
+    <line x1="80" y1="960" x2="220" y2="960"/>
+  </g>
+
+  <!-- ponte -->
+  <g>
+    <rect x="-10" y="742" width="820" height="16" fill="#1c0e1e"/>
+    <rect x="-10" y="758" width="820" height="22" fill="#120812"/>
+    <path d="M60 780c40 34 90 34 130 0M300 780c40 34 90 34 130 0M540 780c40 34 90 34 130 0" fill="none" stroke="#1c0e1e" stroke-width="8"/>
+    <g stroke="#2a1428" stroke-width="3">
+      <line x1="90" y1="742" x2="90" y2="660"/><line x1="400" y1="742" x2="400" y2="640"/>
+      <line x1="710" y1="742" x2="710" y2="660"/>
+    </g>
+    <g stroke="#3a1f3a" stroke-width="1.4">
+      <line x1="90" y1="668" x2="200" y2="742"/><line x1="90" y1="668" x2="20" y2="742"/>
+      <line x1="400" y1="650" x2="520" y2="742"/><line x1="400" y1="650" x2="280" y2="742"/>
+      <line x1="710" y1="668" x2="820" y2="742"/><line x1="710" y1="668" x2="640" y2="742"/>
+    </g>
+  </g>
+
+  <!-- casal de mãos dadas -->
+  <g>
+    <g fill="#0e0610" stroke="#ffd6e0" stroke-opacity=".25" stroke-width="1.4">
+      <!-- menina -->
+      <path d="M372 604c-20 12-30 48-32 92l-2 52h70l-2-52c-2-44-14-80-34-92z"/>
+      <circle cx="372" cy="574" r="24"/>
+      <path d="M350 566c-4-30 10-46 22-46 15 0 27 16 23 48 9 20 6 54 0 74l-8-32c-1-24-7-36-15-36s-14 12-15 36l-8 32c-6-20-9-54 1-76z"/>
+      <!-- menino -->
+      <path d="M440 590c-23 12-34 52-36 100l-2 58h78l-2-58c-2-48-15-88-38-100z"/>
+      <circle cx="440" cy="558" r="27"/>
+      <path d="M414 546c0-26 12-40 26-40s26 14 26 40c-4-12-14-18-26-18s-22 6-26 18z"/>
+    </g>
+    <!-- braços e mãos -->
+    <path d="M398 636c12 8 20 18 24 30" fill="none" stroke="#0e0610" stroke-width="12" stroke-linecap="round"/>
+    <path d="M416 634c-12 8-18 18-20 30" fill="none" stroke="#0e0610" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="404" cy="664" r="8" fill="#0e0610"/>
+    <!-- cabeças inclinadas para cima -->
+    <circle cx="372" cy="566" r="4" fill="#0e0610"/>
+    <circle cx="440" cy="548" r="4" fill="#0e0610"/>
+  </g>
+
+  <rect width="800" height="1000" fill="url(#vignette)"/>
+</svg>

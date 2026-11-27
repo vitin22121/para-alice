@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-labelledby="t3 d3">
+  <title id="t3">Casal no café à noite</title>
+  <desc id="d3">Ilustração de um casal sentado frente a frente em um café à noite, com chuva na janela, xícaras de café e um pedaço de bolo.</desc>
+  <defs>
+    <linearGradient id="room" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#241014"/>
+      <stop offset=".55" stop-color="#3a1c1c"/>
+      <stop offset="1" stop-color="#180a0d"/>
+    </linearGradient>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1230"/>
+      <stop offset=".6" stop-color="#231238"/>
+      <stop offset="1" stop-color="#3a1a35"/>
+    </linearGradient>
+    <linearGradient id="table" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a2a26"/>
+      <stop offset="1" stop-color="#241210"/>
+    </linearGradient>
+    <radialGradient id="lamp" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffd9a8" stop-opacity=".95"/>
+      <stop offset=".45" stop-color="#ffb87a" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#ffb87a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx=".5" cy=".5" r=".72">
+      <stop offset=".5" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0a0406" stop-opacity=".75"/>
+    </radialGradient>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="soft2" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <filter id="bokeh" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#room)"/>
+
+  <!-- janela -->
+  <g>
+    <rect x="74" y="112" width="652" height="528" rx="12" fill="url(#night)"/>
+    <g filter="url(#bokeh)" opacity=".85">
+      <circle cx="170" cy="220" r="20" fill="#ffd9a8" opacity=".65"/>
+      <circle cx="236" cy="300" r="13" fill="#f2a0b5" opacity=".55"/>
+      <circle cx="330" cy="190" r="17" fill="#ffe4b8" opacity=".5"/>
+      <circle cx="420" cy="260" r="11" fill="#f2a0b5" opacity=".6"/>
+      <circle cx="500" cy="180" r="22" fill="#ffd9a8" opacity=".45"/>
+      <circle cx="590" cy="280" r="15" fill="#ffb87a" opacity=".55"/>
+      <circle cx="660" cy="200" r="12" fill="#f2a0b5" opacity=".5"/>
+      <circle cx="620" cy="380" r="19" fill="#ffe4b8" opacity=".4"/>
+      <circle cx="250" cy="420" r="16" fill="#ffb87a" opacity=".45"/>
+      <circle cx="380" cy="470" r="12" fill="#f2a0b5" opacity=".4"/>
+      <circle cx="520" cy="430" r="20" fill="#ffd9a8" opacity=".35"/>
+      <circle cx="120" cy="500" r="14" fill="#f2a0b5" opacity=".4"/>
+    </g>
+    <g stroke="#cfe0ff" stroke-opacity=".22" stroke-width="1.6" stroke-linecap="round">
+      <line x1="120" y1="150" x2="108" y2="240"/><line x1="200" y1="200" x2="188" y2="300"/>
+      <line x1="300" y1="160" x2="288" y2="260"/><line x1="390" y1="220" x2="378" y2="330"/>
+      <line x1="470" y1="150" x2="458" y2="250"/><line x1="560" y1="230" x2="548" y2="340"/>
+      <line x1="640" y1="160" x2="628" y2="260"/><line x1="680" y1="300" x2="668" y2="410"/>
+      <line x1="160" y1="360" x2="148" y2="470"/><line x1="430" y1="360" x2="418" y2="470"/>
+      <line x1="590" y1="430" x2="578" y2="540"/>
+    </g>
+    <!-- reflexo do casal no vidro -->
+    <g opacity=".07" fill="#ffe4b8">
+      <circle cx="250" cy="470" r="26"/>
+      <circle cx="556" cy="458" r="28"/>
+    </g>
+    <!-- moldura -->
+    <rect x="74" y="112" width="652" height="528" rx="12" fill="none" stroke="#4a2a26" stroke-width="12"/>
+    <line x1="400" y1="112" x2="400" y2="640" stroke="#4a2a26" stroke-width="9"/>
+    <line x1="74" y1="376" x2="726" y2="376" stroke="#4a2a26" stroke-width="9"/>
+    <rect x="60" y="98" width="680" height="20" rx="8" fill="#2a1414"/>
+  </g>
+
+  <!-- luminárias -->
+  <g>
+    <line x1="250" y1="0" x2="250" y2="120" stroke="#1c0d0d" stroke-width="3"/>
+    <path d="M214 120h72l-14 42h-44z" fill="#3a1c1c"/>
+    <circle cx="250" cy="170" r="90" fill="url(#lamp)"/>
+    <circle cx="250" cy="162" r="8" fill="#ffe4b8"/>
+    <line x1="560" y1="0" x2="560" y2="96" stroke="#1c0d0d" stroke-width="3"/>
+    <path d="M524 96h72l-14 42h-44z" fill="#3a1c1c"/>
+    <circle cx="560" cy="146" r="80" fill="url(#lamp)"/>
+    <circle cx="560" cy="138" r="8" fill="#ffe4b8"/>
+  </g>
+
+  <!-- mesa -->
+  <g>
+    <rect x="40" y="748" width="720" height="26" rx="6" fill="#5a3430"/>
+    <rect x="40" y="770" width="720" height="230" fill="url(#table)"/>
+    <g stroke="#f2a0b5" stroke-opacity=".10" stroke-width="1.2">
+      <line x1="40" y1="830" x2="760" y2="830"/>
+      <line x1="40" y1="900" x2="760" y2="900"/>
+      <line x1="40" y1="970" x2="760" y2="970"/>
+    </g>
+  </g>
+
+  <!-- xícaras e bolo -->
+  <g>
+    <path d="M286 700h64v26a32 32 0 0 1-64 0z" fill="#f4e6d8"/>
+    <path d="M350 704c18 0 18 26 0 26" fill="none" stroke="#f4e6d8" stroke-width="6"/>
+    <ellipse cx="318" cy="700" rx="32" ry="7" fill="#6b3a2a"/>
+    <path d="M300 674c-6-12 6-16 0-28M318 670c-6-12 6-16 0-28M336 674c-6-12 6-16 0-28" fill="none" stroke="#ffe4b8" stroke-opacity=".35" stroke-width="3" stroke-linecap="round"/>
+
+    <path d="M458 700h64v26a32 32 0 0 1-64 0z" fill="#f4e6d8"/>
+    <path d="M522 704c18 0 18 26 0 26" fill="none" stroke="#f4e6d8" stroke-width="6"/>
+    <ellipse cx="490" cy="700" rx="32" ry="7" fill="#6b3a2a"/>
+    <path d="M472 674c-6-12 6-16 0-28M490 670c-6-12 6-16 0-28M508 674c-6-12 6-16 0-28" fill="none" stroke="#ffe4b8" stroke-opacity=".35" stroke-width="3" stroke-linecap="round"/>
+
+    <g>
+      <path d="M374 742l26-34 26 34z" fill="#f6d2c2"/>
+      <path d="M374 742h52v10h-52z" fill="#e9b9a6"/>
+      <circle cx="400" cy="716" r="4" fill="#c95d7c"/>
+    </g>
+  </g>
+
+  <!-- casal -->
+  <g>
+    <!-- menina, à esquerda, de perfil -->
+    <g fill="#170a10" stroke="#ffcf9e" stroke-opacity=".22" stroke-width="1.3">
+      <path d="M250 566c-30 14-44 60-46 116l-2 62h96l-2-62c-2-56-16-102-46-116z"/>
+      <circle cx="250" cy="534" r="34"/>
+      <path d="M216 528c-4-38 12-58 34-58 21 0 37 20 33 60 8 26 4 70-4 94l-8-40c-1-30-9-46-21-46s-20 16-21 46l-8 40c-8-24-12-68-5-96z"/>
+      <path d="M276 520c10 2 16 8 18 16-8 2-16 0-22-6z"/>
+    </g>
+    <!-- braço dela na mesa -->
+    <path d="M286 660c16 14 24 34 26 62" fill="none" stroke="#170a10" stroke-width="15" stroke-linecap="round"/>
+
+    <!-- menino, à direita, de perfil -->
+    <g fill="#170a10" stroke="#ffcf9e" stroke-opacity=".22" stroke-width="1.3">
+      <path d="M556 550c-33 14-48 64-50 124l-2 70h104l-2-70c-2-60-17-110-50-124z"/>
+      <circle cx="556" cy="516" r="36"/>
+      <path d="M520 508c0-34 16-50 36-50s36 16 36 50c-7-16-20-24-36-24s-29 8-36 24z"/>
+      <path d="M528 506c-8 2-13 8-14 15 7 2 14 0 19-6z"/>
+    </g>
+    <!-- braço dele na mesa -->
+    <path d="M520 646c-16 16-22 38-22 66" fill="none" stroke="#170a10" stroke-width="15" stroke-linecap="round"/>
+
+    <!-- mãos quase se tocando -->
+    <circle cx="316" cy="726" r="9" fill="#170a10"/>
+    <circle cx="492" cy="716" r="9" fill="#170a10"/>
+    <path d="M324 724c52-4 108-6 160-8" fill="none" stroke="#ffe4b8" stroke-opacity=".18" stroke-width="2" stroke-dasharray="2 8"/>
+  </g>
+
+  <rect width="800" height="1000" fill="url(#vignette)"/>
+</svg>
